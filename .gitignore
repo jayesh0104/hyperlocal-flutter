@@ -1,0 +1,129 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# =========================
+# FLUTTER / DART
+# =========================
+.dart_tool/
+.packages
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-version
+pubspec.lock   # ❗ remove this line if you want deterministic builds (usually keep it)
+
+# =========================
+# ANDROID
+# =========================
+android/.gradle/
+android/app/build/
+android/local.properties     # 🔐 contains MAPS_API_KEY
+android/key.properties       # 🔐 keystore config
+android/*.jks                # 🔐 signing keys
+
+# =========================
+# IOS / MACOS
+# =========================
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/ephemeral/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/Config/*.xcconfig        # 🔐 API keys (dev/prod)
+ios/Runner.xcworkspace/
+ios/Runner/GeneratedPluginRegistrant.*
+*.xcuserstate
+*.xcuserdata
+
+macos/Pods/
+macos/Flutter/ephemeral/
+
+# =========================
+# WEB
+# =========================
+web/.env                     # if used
+web/firebase-config.js       # 🔐 if manually added
+build/web/
+
+# =========================
+# FIREBASE
+# =========================
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+
+# =========================
+# ENV / SECRETS
+# =========================
+.env
+.env.*
+*.env
+
+# =========================
+# IDE / OS
+# =========================
+.idea/
+.vscode/
+*.iml
+*.log
+.DS_Store
+Thumbs.db
+
+# =========================
+# NODE (if backend exists)
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# TEMP / CACHE
+# =========================
+.cache/
+.tmp/
