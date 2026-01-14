@@ -1,49 +1,3 @@
-# Miscellaneous
-*.class
-*.log
-*.pyc
-*.swp
-.DS_Store
-.atom/
-.build/
-.buildlog/
-.history
-.svn/
-.swiftpm/
-migrate_working_dir/
-
-# IntelliJ related
-*.iml
-*.ipr
-*.iws
-.idea/
-
-# The .vscode folder contains launch configuration and tasks you configure in
-# VS Code which you may wish to be included in version control, so this line
-# is commented out by default.
-#.vscode/
-
-# Flutter/Dart/Pub related
-**/doc/api/
-**/ios/Flutter/.last_build_id
-.dart_tool/
-.flutter-plugins-dependencies
-.pub-cache/
-.pub/
-/build/
-/coverage/
-
-# Symbolication related
-app.*.symbols
-
-# Obfuscation related
-app.*.map.json
-
-# Android Studio will place build artifacts here
-/android/app/debug
-/android/app/profile
-/android/app/release
-
 # =========================
 # FLUTTER / DART
 # =========================
@@ -51,19 +5,20 @@ app.*.map.json
 .packages
 .pub/
 build/
+coverage/
 .flutter-plugins
 .flutter-plugins-dependencies
 .flutter-version
-pubspec.lock   # ❗ remove this line if you want deterministic builds (usually keep it)
 
 # =========================
 # ANDROID
 # =========================
 android/.gradle/
 android/app/build/
-android/local.properties     # 🔐 contains MAPS_API_KEY
-android/key.properties       # 🔐 keystore config
-android/*.jks                # 🔐 signing keys
+android/local.properties        # 🔐 MAPS_API_KEY
+android/key.properties          # 🔐 keystore config
+android/*.jks                   # 🔐 signing keys
+android/app/google-services.json
 
 # =========================
 # IOS / MACOS
@@ -73,9 +28,10 @@ ios/.symlinks/
 ios/Flutter/ephemeral/
 ios/Flutter/Generated.xcconfig
 ios/Flutter/flutter_export_environment.sh
-ios/Config/*.xcconfig        # 🔐 API keys (dev/prod)
+ios/Config/*.xcconfig           # 🔐 API keys
 ios/Runner.xcworkspace/
 ios/Runner/GeneratedPluginRegistrant.*
+ios/Runner/GoogleService-Info.plist
 *.xcuserstate
 *.xcuserdata
 
@@ -85,17 +41,27 @@ macos/Flutter/ephemeral/
 # =========================
 # WEB
 # =========================
-web/.env                     # if used
-web/firebase-config.js       # 🔐 if manually added
 build/web/
+web/.env
+web/firebase-config.js
 
 # =========================
 # FIREBASE
 # =========================
 .firebase/
+.firebaserc
 firebase-debug.log
 firestore-debug.log
 ui-debug.log
+lib/firebase_options.dart
+
+# =========================
+# NODE / BACKEND
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 
 # =========================
 # ENV / SECRETS
@@ -113,14 +79,6 @@ ui-debug.log
 *.log
 .DS_Store
 Thumbs.db
-
-# =========================
-# NODE (if backend exists)
-# =========================
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
 
 # =========================
 # TEMP / CACHE
